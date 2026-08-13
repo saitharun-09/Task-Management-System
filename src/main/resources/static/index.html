@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <title>Tasks</title>
+</head>
+<body>
+
+    <h1> Tasks Management System</h1>
+    <hr>
+    <div class="main-container">
+    <div>
+
+    <h2> Create Task</h2>
+    <form id="createTask">
+        <input type="hidden" id="task-id">
+        <label for="name">Task Name</label>
+        <input type="text" name="name" id="name" required>
+        <br>
+        <label for="description">Description</label>
+        <input type="text" name="description" id="description" required>
+        <br>
+        <label for="status">Status</label>
+        <select name="status" id="status" required>
+            <option value="Active">Active</option>
+            <option value="Inactive">Inactive</option>
+            <option value="Pending">Pending</option>
+            <option value="Completed">Completed</option>
+        </select>
+        <br><br>
+        <button type="submit" id="submit-button">Add Task</button>
+        <button type="button" id="reset-button">Reset</button>
+    </form>
+
+    </div>
+
+    <hr>
+
+    <div>
+
+    <h2> Tasks List</h2>
+        <br><br>
+        <table border="1">
+            <thead>
+            <tr>
+                <th>ID</th>
+                <th>Title</th>
+                <th>Description</th>
+                <th>Status</th>
+                <th>Actions</th>
+            </tr>
+            </thead>
+            <tbody id="task-table"></tbody>
+        </table>
+    </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
